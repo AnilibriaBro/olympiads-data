@@ -49,7 +49,7 @@ BEGIN:VEVENT
 UID:olymp-7-1@anilibriabro.github.io
 DTSTAMP:20260801T000000Z
 DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
 SUMMARY:Миссия выполнима Твое призвание - фи
  нансист!: отборочный этап
 URL:https://www.fa.ru/for-applicants/olympiads/mission/
@@ -60,6 +60,25 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Завтра: отборочный этап — Миссия в
  ыполнима Твое призвание - финансист!
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:olymp-7-2@anilibriabro.github.io
+DTSTAMP:20260801T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270207
+SUMMARY:Миссия выполнима Твое призвание - фи
+ нансист!: заключительный этап
+URL:https://www.fa.ru/for-applicants/olympiads/mission/
+DESCRIPTION:Сайт олимпиады: https://www.fa.ru/for-applicants/o
+ lympiads/mission/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: заключительный этап — Мис
+ сия выполнима Твое призвание - финансист
+ !
 TRIGGER:-PT14H
 END:VALARM
 END:VEVENT

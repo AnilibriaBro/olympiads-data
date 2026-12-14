@@ -25,4 +25,21 @@ DESCRIPTION:Завтра: отборочный этап — Открыта
 TRIGGER:-PT14H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:olymp-50-1@anilibriabro.github.io
+DTSTAMP:20260801T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Открытая химическая олимпиада: закл
+ ючительный этап
+URL:https://oho.misis.ru
+DESCRIPTION:Сайт олимпиады: https://oho.misis.ru
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: заключительный этап — Отк
+ рытая химическая олимпиада
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

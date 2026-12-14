@@ -11,41 +11,7 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:olymp-1-0@anilibriabro.github.io
 DTSTAMP:20260801T000000Z
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20261207
-SUMMARY:Архитектура и искусство: регистраци
- я
-URL:http://www.raai.sfedu.ru/
-DESCRIPTION:Сайт олимпиады: http://www.raai.sfedu.ru/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Завтра: регистрация — Архитектура
-  и искусство
-TRIGGER:-PT14H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:olymp-1-0-close@anilibriabro.github.io
-DTSTAMP:20260801T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Архитектура и искусство: последний д
- ень регистрации
-URL:http://www.raai.sfedu.ru/
-DESCRIPTION:Сайт олимпиады: http://www.raai.sfedu.ru/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Через два дня закрывается регистр
- ация — Архитектура и искусство
-TRIGGER:-P1DT14H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:olymp-1-1@anilibriabro.github.io
-DTSTAMP:20260801T000000Z
-DTSTART;VALUE=DATE:20261213
+DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270301
 SUMMARY:Архитектура и искусство: отборочный 
  этап

@@ -11,7 +11,7 @@ BEGIN:VEVENT
 UID:olymp-46-0@anilibriabro.github.io
 DTSTAMP:20260801T000000Z
 DTSTART;VALUE=DATE:20261010
-DTEND;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261213
 SUMMARY:Будущее Сибири: регистрация
 URL:https://olymp-sibir.nstu.ru/
 DESCRIPTION:Сайт олимпиады: https://olymp-sibir.nstu.ru/
@@ -26,8 +26,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:olymp-46-0-close@anilibriabro.github.io
 DTSTAMP:20260801T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
 SUMMARY:Будущее Сибири: последний день регис
  трации
 URL:https://olymp-sibir.nstu.ru/

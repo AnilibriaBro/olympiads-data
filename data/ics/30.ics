@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Olympiads app//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Олимпиада: Олимпиада Курчатов
+X-WR-TIMEZONE:Europe/Moscow
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:olymp-30-0@anilibriabro.github.io
+DTSTAMP:20260801T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270117
+SUMMARY:Олимпиада Курчатов: регистрация
+URL:https://olimpiadakurchatov.ru
+DESCRIPTION:Сайт олимпиады: https://olimpiadakurchatov.ru
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: регистрация — Олимпиада К
+ урчатов
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:olymp-30-0-close@anilibriabro.github.io
+DTSTAMP:20260801T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Олимпиада Курчатов: последний день р
+ егистрации
+URL:https://olimpiadakurchatov.ru
+DESCRIPTION:Сайт олимпиады: https://olimpiadakurchatov.ru
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Через два дня закрывается регистр
+ ация — Олимпиада Курчатов
+TRIGGER:-P1DT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:olymp-30-1@anilibriabro.github.io
+DTSTAMP:20260801T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270117
+SUMMARY:Олимпиада Курчатов: отборочный этап
+URL:https://olimpiadakurchatov.ru
+DESCRIPTION:Сайт олимпиады: https://olimpiadakurchatov.ru
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: отборочный этап — Олимпиа
+ да Курчатов
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:olymp-30-2@anilibriabro.github.io
+DTSTAMP:20260801T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:Олимпиада Курчатов: заключительный 
+ этап
+URL:https://olimpiadakurchatov.ru
+DESCRIPTION:Сайт олимпиады: https://olimpiadakurchatov.ru
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: заключительный этап — Оли
+ мпиада Курчатов
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

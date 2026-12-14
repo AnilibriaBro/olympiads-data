@@ -10,7 +10,7 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:olymp-41-0@anilibriabro.github.io
 DTSTAMP:20260801T000000Z
-DTSTART;VALUE=DATE:20260901
+DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:ТехноКубок: регистрация
 URL:https://techno-cup.ru/
@@ -20,23 +20,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Завтра: регистрация — ТехноКубок
 TRIGGER:-PT14H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:olymp-41-0-close@anilibriabro.github.io
-DTSTAMP:20260801T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:ТехноКубок: последний день регистра
- ции
-URL:https://techno-cup.ru/
-DESCRIPTION:Сайт олимпиады: https://techno-cup.ru/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Через два дня закрывается регистр
- ация — ТехноКубок
-TRIGGER:-P1DT14H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

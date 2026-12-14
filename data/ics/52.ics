@@ -11,7 +11,7 @@ BEGIN:VEVENT
 UID:olymp-52-0@anilibriabro.github.io
 DTSTAMP:20260801T000000Z
 DTSTART;VALUE=DATE:20260927
-DTEND;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261226
 SUMMARY:Росатом: отборочный этап
 URL:https://olymp.mephi.ru/rosatom_it/
 DESCRIPTION:Сайт олимпиады: https://olymp.mephi.ru/rosatom_it/
@@ -26,7 +26,7 @@ BEGIN:VEVENT
 UID:olymp-52-1@anilibriabro.github.io
 DTSTAMP:20260801T000000Z
 DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20270131
 SUMMARY:Росатом: заключительный этап
 URL:https://olymp.mephi.ru/rosatom_it/
 DESCRIPTION:Сайт олимпиады: https://olymp.mephi.ru/rosatom_it/

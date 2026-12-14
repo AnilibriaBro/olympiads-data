@@ -12,7 +12,7 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:olymp-44-0@anilibriabro.github.io
 DTSTAMP:20260801T000000Z
-DTSTART;VALUE=DATE:20261130
+DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261229
 SUMMARY:Всероссийский государственный унив
  ерситет юстиции (РПА Минюста России): рег
@@ -49,25 +49,6 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:olymp-44-1@anilibriabro.github.io
-DTSTAMP:20260801T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Всероссийский государственный унив
- ерситет юстиции (РПА Минюста России): отб
- орочный этап
-URL:https://olimp.rpa-mu.ru/
-DESCRIPTION:Сайт олимпиады: https://olimp.rpa-mu.ru/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Завтра: отборочный этап — Всеросс
- ийский государственный университет юст
- иции (РПА Минюста России)
-TRIGGER:-PT14H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:olymp-44-2@anilibriabro.github.io
 DTSTAMP:20260801T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315

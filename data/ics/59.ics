@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Olympiads app//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Олимпиада: Турнир имени М.В. Ломон
+ осова
+X-WR-TIMEZONE:Europe/Moscow
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:olymp-59-0@anilibriabro.github.io
+DTSTAMP:20260801T000000Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:Турнир имени М.В. Ломоносова: регистр
+ ация
+URL:http://turlom.olimpiada.ru/
+DESCRIPTION:Сайт олимпиады: http://turlom.olimpiada.ru/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: регистрация — Турнир имен
+ и М.В. Ломоносова
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:olymp-59-1@anilibriabro.github.io
+DTSTAMP:20260801T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Турнир имени М.В. Ломоносова: заключи
+ тельный этап
+URL:http://turlom.olimpiada.ru/
+DESCRIPTION:Сайт олимпиады: http://turlom.olimpiada.ru/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: заключительный этап — Тур
+ нир имени М.В. Ломоносова
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
