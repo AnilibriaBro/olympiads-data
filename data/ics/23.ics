@@ -12,7 +12,7 @@ BEGIN:VEVENT
 UID:olymp-23-0@anilibriabro.github.io
 DTSTAMP:20260801T000000Z
 DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261231
 SUMMARY:Казанский (Приволжский) федеральный 
  университет: регистрация
 URL:https://malun.kpfu.ru/mpo
@@ -28,8 +28,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:olymp-23-0-close@anilibriabro.github.io
 DTSTAMP:20260801T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
 SUMMARY:Казанский (Приволжский) федеральный 
  университет: последний день регистрации
 URL:https://malun.kpfu.ru/mpo
@@ -64,8 +64,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:olymp-23-2@anilibriabro.github.io
 DTSTAMP:20260801T000000Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270208
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270131
 SUMMARY:Казанский (Приволжский) федеральный 
  университет: заключительный этап
 URL:https://malun.kpfu.ru/mpo

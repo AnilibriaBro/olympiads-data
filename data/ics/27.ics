@@ -48,7 +48,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:olymp-27-1@anilibriabro.github.io
 DTSTAMP:20260801T000000Z
-DTSTART;VALUE=DATE:20261215
+DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Московская открытая олимпиада школь
  ников по геологии: отборочный этап
