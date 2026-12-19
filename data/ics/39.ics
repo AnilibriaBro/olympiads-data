@@ -56,4 +56,20 @@ DESCRIPTION:Завтра: отборочный этап — Шаг в бу
 TRIGGER:-PT14H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:olymp-39-2@anilibriabro.github.io
+DTSTAMP:20260801T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270322
+SUMMARY:Шаг в будущее: заключительный этап
+URL:https://olymp.bmstu.ru
+DESCRIPTION:Сайт олимпиады: https://olymp.bmstu.ru
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: заключительный этап — Шаг 
+ в будущее
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

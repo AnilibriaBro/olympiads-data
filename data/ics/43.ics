@@ -64,4 +64,23 @@ DESCRIPTION:Завтра: отборочный этап — Олимпиа
 TRIGGER:-PT14H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:olymp-43-2@anilibriabro.github.io
+DTSTAMP:20260801T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270301
+SUMMARY:Олимпиада школьников Санкт-Петербур
+ гского государственног…: заключительны
+ й этап
+URL:http://www.olympiada.spbu.ru/
+DESCRIPTION:Сайт олимпиады: http://www.olympiada.spbu.ru/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: заключительный этап — Оли
+ мпиада школьников Санкт-Петербургского 
+ государственног…
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
 END:VCALENDAR
