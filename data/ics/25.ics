@@ -22,4 +22,20 @@ DESCRIPTION:Завтра: отборочный этап — Звезда
 TRIGGER:-PT14H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:olymp-25-1@anilibriabro.github.io
+DTSTAMP:20260801T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270322
+SUMMARY:Звезда: заключительный этап
+URL:http://zv.susu.ru/
+DESCRIPTION:Сайт олимпиады: http://zv.susu.ru/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: заключительный этап — Зве
+ зда
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

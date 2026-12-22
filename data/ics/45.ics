@@ -25,4 +25,21 @@ DESCRIPTION:Завтра: отборочный этап — Олимпиа
 TRIGGER:-PT14H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:olymp-45-1@anilibriabro.github.io
+DTSTAMP:20260801T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20270118
+SUMMARY:Олимпиада Юношеской математической 
+ школы: заключительный этап
+URL:http://yumsh.spbu.ru
+DESCRIPTION:Сайт олимпиады: http://yumsh.spbu.ru
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: заключительный этап — Оли
+ мпиада Юношеской математической школы
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
 END:VCALENDAR
