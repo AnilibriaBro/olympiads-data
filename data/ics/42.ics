@@ -12,7 +12,7 @@ BEGIN:VEVENT
 UID:olymp-42-0@anilibriabro.github.io
 DTSTAMP:20260801T000000Z
 DTSTART;VALUE=DATE:20260916
-DTEND;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20270119
 SUMMARY:Олимпиада школьников Российской ака
  демии народного хозяйс…: регистрация
 URL:https://www.ranepa.ru/olymp/
@@ -29,8 +29,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:olymp-42-0-close@anilibriabro.github.io
 DTSTAMP:20260801T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
 SUMMARY:Олимпиада школьников Российской ака
  демии народного хозяйс…: последний день
   регистрации
