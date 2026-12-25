@@ -64,4 +64,23 @@ DESCRIPTION:Завтра: отборочный этап — Олимпиа
 TRIGGER:-PT14H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:olymp-42-2@anilibriabro.github.io
+DTSTAMP:20260801T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270208
+SUMMARY:Олимпиада школьников Российской ака
+ демии народного хозяйс…: заключительны
+ й этап
+URL:https://www.ranepa.ru/olymp/
+DESCRIPTION:Сайт олимпиады: https://www.ranepa.ru/olymp/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: заключительный этап — Оли
+ мпиада школьников Российской академии н
+ ародного хозяйс…
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
 END:VCALENDAR
