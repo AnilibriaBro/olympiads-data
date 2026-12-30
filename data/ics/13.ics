@@ -26,4 +26,22 @@ DESCRIPTION:Завтра: отборочный этап — Инженер
 TRIGGER:-PT14H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:olymp-13-1@anilibriabro.github.io
+DTSTAMP:20260801T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Инженерная олимпиада школьников: за
+ ключительный этап
+URL:https://olymp.mephi.ru/engineering/about
+DESCRIPTION:Сайт олимпиады: https://olymp.mephi.ru/engineering
+ /about
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: заключительный этап — Инж
+ енерная олимпиада школьников
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
 END:VCALENDAR
