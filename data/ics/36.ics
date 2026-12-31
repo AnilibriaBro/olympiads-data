@@ -10,6 +10,39 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:olymp-36-0@anilibriabro.github.io
 DTSTAMP:20260801T000000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20270112
+SUMMARY:Надежда энергетики: регистрация
+URL:http://www.energy-hope.ru
+DESCRIPTION:Сайт олимпиады: http://www.energy-hope.ru
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: регистрация — Надежда эне
+ ргетики
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:olymp-36-0-close@anilibriabro.github.io
+DTSTAMP:20260801T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Надежда энергетики: последний день р
+ егистрации
+URL:http://www.energy-hope.ru
+DESCRIPTION:Сайт олимпиады: http://www.energy-hope.ru
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Через два дня закрывается регистр
+ ация — Надежда энергетики
+TRIGGER:-P1DT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:olymp-36-1@anilibriabro.github.io
+DTSTAMP:20260801T000000Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261130
 SUMMARY:Надежда энергетики: отборочный этап
